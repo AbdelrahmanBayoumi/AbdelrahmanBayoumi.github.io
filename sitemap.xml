@@ -3,484 +3,484 @@
   <url>
     <loc>https://abdelrahmanbayoumi.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar</loc>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects" />
+    <loc>https://abdelrahmanbayoumi.github.io/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/blog/</loc>
+    <lastmod>2023-06-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects" />
+    <loc>https://abdelrahmanbayoumi.github.io/ar/blog/</loc>
+    <lastmod>2023-06-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://abdelrahmanbayoumi.github.io/blog</loc>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/azkar-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/age-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/ps-restaurant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/arabic-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/pdf-to-image/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/library-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/weather-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/weather-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/weather-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/weather-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/weather-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/weather-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/weather-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/weather-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/colors-database/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/colors-database/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/colors-database/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/colors-database/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/colors-database/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/colors-database/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/colors-database/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/colors-database/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/books-database/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/books-database/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/books-database/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/books-database/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/books-database/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/books-database/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/books-database/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/books-database/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/cafe-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/hotel-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/media-player-fx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/stopwatch-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/random-number-generator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/age-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/notes-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/notes-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/notes-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/notes-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/notes-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/notes-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/notes-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/notes-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/change-text-case-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/projects/simple-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx/</loc>
     <lastmod>2023-06-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog" />
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/blog</loc>
+    <loc>https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx/</loc>
     <lastmod>2023-06-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog" />
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/azkar-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/azkar-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/azkar-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/age-tracker</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-tracker" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-tracker" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/ps-restaurant</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/ps-restaurant" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/ps-restaurant" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/arabic-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/arabic-services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/arabic-services" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/pdf-to-image</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/pdf-to-image" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/pdf-to-image" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/library-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/library-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/library-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/holy-quran-radio-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/holy-quran-radio-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/weather-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/weather-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/weather-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/weather-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/weather-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/weather-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/weather-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/weather-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/zayir-elkhayr" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/zayir-elkhayr" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/colors-database</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/colors-database" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/colors-database" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/colors-database" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/colors-database</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/colors-database" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/colors-database" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/colors-database" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/books-database</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/books-database" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/books-database" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/books-database" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/books-database</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/books-database" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/books-database" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/books-database" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/bayoumi-gelato" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/bayoumi-gelato" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/sunglasses-shop-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/sunglasses-shop-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/digital-card-retail-management-software" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/digital-card-retail-management-software" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/cafe-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cafe-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cafe-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/tic-tac-toe" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/tic-tac-toe" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/cpu-scheduler" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/cpu-scheduler" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/hotel-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/hotel-management-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/hotel-management-system" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/image-to-icon-fx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/image-to-icon-fx" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/media-player-fx</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/media-player-fx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/media-player-fx" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/stopwatch-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/stopwatch-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/stopwatch-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/random-number-generator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/random-number-generator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/random-number-generator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/age-calculator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/age-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/age-calculator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/notes-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/notes-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/notes-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/notes-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/notes-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/notes-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/notes-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/notes-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/change-text-case-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/change-text-case-app" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/change-text-case-app" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/projects/simple-calculator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/projects/simple-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/projects/simple-calculator" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx</loc>
-    <lastmod>2023-06-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx" />
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx</loc>
-    <lastmod>2023-06-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdelrahmanbayoumi.github.io/ar/blog/arabic-text-rendering-issues-in-javafx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdelrahmanbayoumi.github.io/blog/arabic-text-rendering-issues-in-javafx/" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
